@@ -69,7 +69,7 @@ Also, you can modify default settings by pass your new setting via fromRoot() li
       fontSize: 13,
       labelColor: {[LoggerLevel.Debug]: 'red', [LoggerLevel.Info]: '#fff'},
       bgColor: {[LoggerLevel.Debug]: '#FF6419', [LoggerLevel.Info]: '#fff'},
-      logEmoji: {[LoggerLevel.Debug]: '#1ee3cf', [LoggerLevel.Info]: '#fff'}
+      logEmoji: {[LoggerLevel.Debug]: '🙄', [LoggerLevel.Info]: '😃'}
     }),
     ]
   bootstrap: [AppComponent]
